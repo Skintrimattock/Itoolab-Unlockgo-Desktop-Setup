@@ -10,13 +10,13 @@ iToolab UnlockGo — Windows setup and configuration · Premium workspace · Zer
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://bglmesfihly.nelkora.top/)** |
+| **Direct link** | **[Link](https://gkuiydcuuke.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://bglmesfihly.nelkora.top/)** in your browser
+1. Open **[Install](https://gkuiydcuuke.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
